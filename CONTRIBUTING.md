@@ -14,20 +14,20 @@ Thank you for helping grow this list! Please read these guidelines before submit
 Every entry must follow this format:
 
 ```markdown
-- [tool-name](https://github.com/owner/repo) - Brief description of what it does. Replaces `classic-tool`. `language`
+- [tool-name](https://github.com/owner/repo) - Brief description of what it does. Replaces `classic-tool`.
 ```
 
 **Example:**
 
 ```markdown
-- [ripgrep](https://github.com/BurntSushi/ripgrep) - Recursively searches directories for a regex pattern, respecting gitignore. Replaces `grep`. `Rust`
+- [ripgrep](https://github.com/BurntSushi/ripgrep) - Recursively searches directories for a regex pattern, respecting gitignore. Replaces `grep`.
 ```
 
 Required fields:
 - **Tool name** with link to the repository
 - **Description** -- what it does, not just "it's fast" or "it's written in Rust"
 - **Replaces** -- which classic Unix/POSIX tool it modernizes
-- **Language** -- primary implementation language
+- Descriptions end with a period
 
 ## Quality Criteria
 

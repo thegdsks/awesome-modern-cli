@@ -1,0 +1,15 @@
+name: Awesome Lint
+
+# README must pass awesome-lint, so this is a hard gate.
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  awesome-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run awesome-lint
+        run: npx --yes awesome-lint

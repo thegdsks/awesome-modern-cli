@@ -3,7 +3,6 @@
 **Tool name:** <!-- e.g., ripgrep -->
 **Repository URL:** <!-- e.g., https://github.com/BurntSushi/ripgrep -->
 **What classic tool does it replace?** <!-- e.g., grep -->
-**Language:** <!-- e.g., Rust, Go, Python -->
 
 ## Why is it awesome?
 
@@ -19,7 +18,7 @@ Explain what makes this tool worth including. Focus on concrete improvements:
 - [ ] Tool has **100+ GitHub stars**
 - [ ] Tool has been **committed to in the last 12 months**
 - [ ] I have **tested this tool locally** or used it meaningfully
-- [ ] Entry follows the **required format**: `[name](url) - Description. Replaces \`classic\`. \`Language\``
+- [ ] Entry follows the **required format**: `[name](url) - Description. Replaces \`classic\`.`
 - [ ] Entry is in **alphabetical order** within its section
 - [ ] This PR contains **only one tool**
 - [ ] I have disclosed if I am the **author or maintainer** of this tool

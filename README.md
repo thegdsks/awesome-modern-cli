@@ -142,7 +142,7 @@ Faster, prettier, smarter alternatives to the classic command-line Unix utilitie
     <td align="center">
       <a href="https://github.com/ajeetdsouza/zoxide"><b>zoxide</b></a><br>
       <sub>smarter cd</sub><br><br>
-      <a href="https://github.com/ajeetdsouza/zoxide"><img src="https://raw.githubusercontent.com/ajeetdsouza/zoxide/main/contrib/tutorial.webp" width="400" /></a>
+      <a href="https://github.com/ajeetdsouza/zoxide"><img src="https://raw.githubusercontent.com/ajeetdsouza/zoxide/main/contrib/tutorial.gif" width="400" /></a>
     </td>
     <td align="center">
       <a href="https://github.com/sharkdp/hyperfine"><b>hyperfine</b></a><br>
@@ -368,6 +368,7 @@ Faster, prettier, smarter alternatives to the classic command-line Unix utilitie
 - [gping](https://github.com/orf/gping) - Ping, but with a graph.
 - [miniserve](https://github.com/svenstaro/miniserve) - Serve files over HTTP from the terminal with a single command.
 - [netscanner](https://github.com/Chleba/netscanner) - A TUI network scanner.
+- [Network Doctor](https://github.com/heymaikol/network-doctor) - Diagnoses interface, DNS, TCP, TLS, HTTP, proxy, and path MTU failures with actionable fixes. Replaces manual `ping`, `dig`, and `curl` troubleshooting.
 - [nibble](https://github.com/backendsystems/nibble) - A fast local network scanner with hardware vendor detection and service names.
 - [sniffnet](https://github.com/GyulyVGC/sniffnet) - Monitor your network traffic easily with a cross-platform TUI.
 - [termshark](https://github.com/gcla/termshark) - A terminal UI for tshark, inspired by Wireshark.
@@ -474,6 +475,7 @@ Faster, prettier, smarter alternatives to the classic command-line Unix utilitie
 > Docker TUIs and container management.
 
 - [ctop](https://github.com/bcicen/ctop) - Top-like interface for container metrics.
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI pentest platform and MCP host, covering web, API, Active Directory and Kubernetes, with proof of exploitation.
 - [dive](https://github.com/wagoodman/dive) - Tool for exploring each layer in a Docker image.
 - [lazydocker](https://github.com/jesseduffield/lazydocker) - The lazier way to manage everything Docker.
 - [nerdctl](https://github.com/containerd/nerdctl) - Docker-compatible CLI for containerd with Compose and rootless support.
@@ -494,6 +496,7 @@ Faster, prettier, smarter alternatives to the classic command-line Unix utilitie
 
 - [harlequin](https://github.com/tconbeer/harlequin) - The SQL IDE for your terminal.
 - [iredis](https://github.com/laixintao/iredis) - Redis client with autocompletion and syntax highlighting.
+- [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) - Open-source Git GUI and multi-worktree client with an amazing UI built for parallel agentic workflows, featuring programmatic verifications and review loops.
 - [lazysql](https://github.com/jorgerojas26/lazysql) - A cross-platform TUI database management tool.
 - [mycli](https://github.com/dbcli/mycli) - MySQL client with autocompletion and syntax highlighting.
 - [pgcli](https://github.com/dbcli/pgcli) - PostgreSQL client with autocompletion and syntax highlighting.
@@ -562,6 +565,7 @@ Faster, prettier, smarter alternatives to the classic command-line Unix utilitie
 - [himalaya](https://github.com/pimalaya/himalaya) - CLI email client supporting IMAP, JMAP, and Maildir with scriptable interface.
 - [iamb](https://iamb.chat) - A Matrix client for Vim addicts.
 - [newsboat](https://github.com/newsboat/newsboat) - An RSS/Atom feed reader for the text console.
+- [tlgr](https://github.com/tlgrcli/tlgr) - Telegram client for scripts and AI agents with JSON output, a background daemon, and webhook event push. Replaces `telegram-cli`.
 
 ## Productivity
 
@@ -630,6 +634,7 @@ Faster, prettier, smarter alternatives to the classic command-line Unix utilitie
 - [awesome-tuis](https://github.com/rothgar/awesome-tuis) - List of projects that provide terminal user interfaces.
 - [Charm](https://charm.land) - Tools to make the command line glamorous (bubbletea, lipgloss, glow, etc.).
 - [The Art of Command Line](https://github.com/jlevy/the-art-of-command-line) - Master the command line in one page.
+- [The Terminal Index](https://cli.masoko.net) - Curated directory of 260+ CLI and TUI tools with screenshots, ratings and "alternatives to" pages for classic Unix tools.
 
 ---
 
@@ -639,4 +644,4 @@ Contributions welcome! Read `CONTRIBUTING.md` first.
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=thegdsks/awesome-modern-cli&type=Date)](https://star-history.com/#thegdsks/awesome-modern-cli&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=thegdsks/awesome-modern-cli&type=Date)](https://star-history.dera.page/#thegdsks/awesome-modern-cli&type=Date)
