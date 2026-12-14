@@ -373,6 +373,7 @@ Faster, prettier, smarter alternatives to the classic command-line Unix utilitie
 - [sniffnet](https://github.com/GyulyVGC/sniffnet) - Monitor your network traffic easily with a cross-platform TUI.
 - [termshark](https://github.com/gcla/termshark) - A terminal UI for tshark, inspired by Wireshark.
 - [trippy](https://github.com/fujiapple852/trippy) - A network diagnostic tool combining ping and traceroute with rich TUI.
+- [whilo-trace](https://github.com/Whilo-Labs/whilo-trace) - Watches the network path to several hosts at once with live per-hop loss and latency, keeps the history and writes an HTML, CSV and JSON report for your ISP. Also has a desktop app with timelines and a route map. Replaces `mtr`.
 
 ## HTTP Clients
 
