@@ -614,6 +614,7 @@ Faster, prettier, smarter alternatives to the classic command-line Unix utilitie
 - [monolith](https://github.com/Y2Z/monolith) - Save complete web pages as a single HTML file with all assets embedded.
 
 ## Miscellaneous
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Local Rust MCP server and Chrome extension for driving your real signed-in Chrome and desktop apps in the background.
 
 > Tools that defy easy categorization but are too good to leave out.
 
