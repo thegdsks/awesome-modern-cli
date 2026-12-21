@@ -3,16 +3,18 @@
 <a href="https://github.com/thegdsks/awesome-modern-cli">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/lockup-dark.svg">
-    <img src="assets/lockup-light.svg" alt="Awesome Modern CLI, an Active Awesome list by GLINR Studios" height="96">
+    <img src="assets/lockup-light.svg" alt="Active Awesome list by GLINR Studios" height="40">
   </picture>
 </a>
 
-**Faster, prettier, smarter replacements for the Unix tools you use every day.**
+# Awesome Modern CLI
+
+Faster, prettier, smarter replacements for the Unix tools you use every day.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Stars](https://img.shields.io/github/stars/thegdsks/awesome-modern-cli?style=flat-square&color=E8650A)](https://github.com/thegdsks/awesome-modern-cli/stargazers)
-[![Tools](https://img.shields.io/badge/tools-290+-E8650A?style=flat-square)](#contents)
-[![Categories](https://img.shields.io/badge/categories-45-E8650A?style=flat-square)](#contents)
+![Tools](https://img.shields.io/badge/tools-290+-E8650A?style=flat-square)
+![Categories](https://img.shields.io/badge/categories-45-E8650A?style=flat-square)
 [![Last Commit](https://img.shields.io/github/last-commit/thegdsks/awesome-modern-cli?style=flat-square&color=E8650A)](https://github.com/thegdsks/awesome-modern-cli/commits/main)
 [![License](https://img.shields.io/badge/license-CC0-blue?style=flat-square)](LICENSE)
 
