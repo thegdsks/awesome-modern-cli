@@ -16,6 +16,7 @@ Faster, prettier, smarter replacements for the Unix tools you use every day.
 ![Tools](https://img.shields.io/badge/tools-290+-E8650A?style=flat-square)
 ![Categories](https://img.shields.io/badge/categories-45-E8650A?style=flat-square)
 [![Last Commit](https://img.shields.io/github/last-commit/thegdsks/awesome-modern-cli?style=flat-square&color=E8650A)](https://github.com/thegdsks/awesome-modern-cli/commits/main)
+![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)
 [![License](https://img.shields.io/badge/license-CC0-blue?style=flat-square)](LICENSE)
 
 [Contents](#contents) · [What is this?](about.md) · [Add a tool](CONTRIBUTING.md) · [Code of conduct](code-of-conduct.md)
