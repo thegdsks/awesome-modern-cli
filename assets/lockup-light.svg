@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" role="img" aria-label="Awesome Modern CLI, an Active Awesome list by GLINR Studios"><title>Awesome Modern CLI, an Active Awesome list by GLINR Studios</title>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="180" y2="180"><stop offset="0" stop-color="#FB8E58"/><stop offset=".52" stop-color="#E8650A"/><stop offset="1" stop-color="#B84E06"/></linearGradient></defs>
+<g id="icon"><rect x="10" y="10" width="180" height="180" rx="44" fill="#f3f0ec"/>
+<circle cx="56" cy="62" r="24" fill="#E8650A" opacity=".22"/><circle cx="56" cy="62" r="12" fill="url(#g)"/><rect x="86" y="53" width="78" height="18" rx="9" fill="#14171c"/>
+<circle cx="56" cy="100" r="9" fill="#14171c" opacity=".55"/><rect x="86" y="92" width="58" height="16" rx="8" fill="#14171c" opacity=".55"/>
+<circle cx="56" cy="136" r="9" fill="#14171c" opacity=".55"/><rect x="86" y="128" width="68" height="16" rx="8" fill="#14171c" opacity=".55"/></g>
+<g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="222" y="92" font-size="56" font-weight="800" letter-spacing="-1.5" fill="#14171c">Awesome Modern</text>
+<text x="222" y="150" font-size="56" font-weight="800" letter-spacing="-1.5" fill="url(#g)">CLI</text>
+<g transform="translate(222 166) scale(.1)"><path d="M202.17 88.56 A84 84 0 1 0 202.17 167.44 L202.17 128 L150 128" fill="none" stroke="url(#g)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><circle cx="214" cy="208" r="13" fill="#E8650A"/></g>
+<text x="256" y="186" font-size="17" font-weight="600" letter-spacing=".4" fill="#5b6470">Active Awesome list · by GLINR Studios</text></g></svg>
