@@ -20,9 +20,14 @@ Faster, prettier, smarter replacements for the Unix tools you use every day.
 
 [Contents](#contents) · [What is this?](about.md) · [Add a tool](CONTRIBUTING.md) · [Code of conduct](code-of-conduct.md)
 
-</div>
-
 Grouped by the classic tool you would reach for, from `ls` and `grep` to `top` and `curl`. Each tool has 100+ stars, a commit in the last 12 months, and a real install path.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/replacements-dark.svg">
+  <img src="assets/replacements-light.svg" alt="ls to eza, cat to bat, find to fd, grep to ripgrep, du to dust, top to btop, cd to zoxide, sed to sd" width="560">
+</picture>
+
+</div>
 
 ---
 
