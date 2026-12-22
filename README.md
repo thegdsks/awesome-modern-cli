@@ -458,6 +458,7 @@ Grouped by the classic tool you would reach for, from `ls` and `grep` to `top` a
 - [bacon](https://github.com/Canop/bacon) - Background code checker, designed for Rust but works for any language.
 - [entr](https://github.com/eradman/entr) - Run arbitrary commands when files change.
 - [just](https://github.com/casey/just) - A handy command runner for project-specific tasks, a modern make.
+- [viddy](https://github.com/sachaos/viddy) - A modern watch command with diff highlighting, history, and rollback.
 - [watchexec](https://github.com/watchexec/watchexec) - Execute commands in response to file modifications.
 
 ## Version Managers
