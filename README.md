@@ -195,6 +195,7 @@ Grouped by the classic tool you would reach for, from `ls` and `grep` to `top` a
 - [clifm](https://github.com/leo-arch/clifm) - A command-line file manager that lives in the shell.
 - [f2](https://github.com/ayoisaiah/f2) - Cross-platform tool for fast, safe, and flexible batch renaming.
 - [fclones](https://github.com/pkolaczk/fclones) - Efficient duplicate file finder and remover.
+- [formise-pdf-mcp](https://github.com/leonvarga-dev/formise-pdf-mcp) - Zero-dependency local PDF security & diagnostics CLI (XFA detection, FlateDecode redaction leak auditing, and active script stripping).
 - [fuc](https://github.com/supercilex/fuc) - Fast cp and rm commands for modern hardware.
 - [joshuto](https://github.com/kamiyaa/joshuto) - Ranger-like terminal file manager with vi keybindings.
 - [kondo](https://github.com/tbillington/kondo) - Find and delete software project build artifacts to reclaim disk space.
