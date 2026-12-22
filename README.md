@@ -645,6 +645,7 @@ Grouped by the classic tool you would reach for, from `ls` and `grep` to `top` a
 ## Resources
 
 - [awesome-cli-apps](https://github.com/agarrharr/awesome-cli-apps) - A curated list of command line apps.
+- [awesome-dev-tools](https://github.com/open-lists/awesome-dev-tools) - A curated list of command line, Git, API, database and container tools that work across languages.
 - [awesome-shell](https://github.com/alebcay/awesome-shell) - A curated list of awesome command-line frameworks, toolkits, guides, and gizmos.
 - [awesome-tuis](https://github.com/rothgar/awesome-tuis) - List of projects that provide terminal user interfaces.
 - [Charm](https://charm.land) - Tools to make the command line glamorous (bubbletea, lipgloss, glow, etc.).
