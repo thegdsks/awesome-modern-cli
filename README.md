@@ -528,6 +528,7 @@ Grouped by the classic tool you would reach for, from `ls` and `grep` to `top` a
 - [gopass](https://github.com/gopasspw/gopass) - Fully-featured password manager compatible with pass.
 - [gpg-tui](https://github.com/orhun/gpg-tui) - A terminal user interface for GnuPG.
 - [rage](https://github.com/str4d/rage) - A simple, modern, and secure file encryption tool (age implementation).
+- [soloknuckle](https://github.com/z99wE/soloknuckle) - Local pre-push hygiene gate that scans staged diffs for secrets, risky patterns, and missing quality gates (CLI, pre-commit hook, MCP server, and GitHub Action).
 
 ## Calculator
 
