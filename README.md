@@ -379,6 +379,7 @@ Grouped by the classic tool you would reach for, from `ls` and `grep` to `top` a
 
 > Tools for network diagnostics, scanning, traffic analysis, and file serving/transfer.
 
+- [blip](https://github.com/picogeeks/blip) - Adaptive multi-stream internet speed test (TUI and CLI) with bufferbloat soak tests, loaded latency, UDP packet loss, local SQLite history, and JSON/CSV/Markdown output. Replaces `speedtest-cli`.
 - [copyparty](https://github.com/9001/copyparty) - Portable file server with resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, and media indexing.
 - [gping](https://github.com/orf/gping) - Ping, but with a graph.
 - [miniserve](https://github.com/svenstaro/miniserve) - Serve files over HTTP from the terminal with a single command.
