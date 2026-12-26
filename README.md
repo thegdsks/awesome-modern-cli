@@ -576,6 +576,7 @@ Grouped by the classic tool you would reach for, from `ls` and `grep` to `top` a
 > Terminal-based chat and email clients.
 
 - [aerc](https://aerc-mail.org/) - A pretty good email client for the terminal.
+- [alook](https://alook.ai) - Open-source (Apache-2.0) CLI and background daemon (`@alook/cli`, `@alook/daemon`) with JSON output for team chat channels and connecting local coding agents (Claude Code, Codex, OpenCode, Gemini CLI) into shared rooms.
 - [gomuks](https://github.com/gomuks/gomuks) - A Matrix client for the terminal.
 - [himalaya](https://github.com/pimalaya/himalaya) - CLI email client supporting IMAP, JMAP, and Maildir with scriptable interface.
 - [iamb](https://iamb.chat) - A Matrix client for Vim addicts.
