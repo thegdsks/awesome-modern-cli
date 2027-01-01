@@ -274,6 +274,7 @@ Grouped by the classic tool you would reach for, from `ls` and `grep` to `top` a
 - [jsongrep](https://github.com/micahkepe/jsongrep) - Fast search tool for JSON, YAML, and TOML with path query syntax.
 - [qsv](https://github.com/dathere/qsv) - A high-performance CSV toolkit, xsv fork with 34+ extra commands.
 - [sc-im](https://github.com/andmarti1424/sc-im) - A vim-like spreadsheet calculator for the terminal.
+- [shopify-csv-preflight](https://github.com/ww1049282751/shopify-csv-preflight) - Zero-dependency Node.js CLI to pre-flight Shopify and WooCommerce supplier CSVs for scientific-notation barcodes, $0 prices, European comma decimals, UTF-8 BOM, and duplicate SKUs before import.
 - [Tabiew](https://github.com/shshemi/tabiew) - Lightweight TUI to view and query CSV, TSV, and Parquet files.
 - [visidata](https://github.com/saulpw/visidata) - A terminal spreadsheet multitool for exploring and arranging data.
 - [xq](https://github.com/sibprogrammer/xq) - XML and HTML beautifier and content extractor.
