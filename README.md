@@ -172,6 +172,7 @@ Grouped by the classic tool you would reach for, from `ls` and `grep` to `top` a
 
 ## File Listing
 
+- [ada-title-ii-pdf-audit-cli](https://github.com/ww1049282751/ada-title-ii-pdf-audit-cli) - Zero-dependency Node CLI for local PDF accessibility structure audits and ADA Title II archive/reflow triage with formula-safe CSV export.
 > Replacements for `ls` and `tree`.
 
 - [broot](https://github.com/Canop/broot) - A new way to see and navigate directory trees with fuzzy search.
