@@ -632,6 +632,7 @@ Grouped by the classic tool you would reach for, from `ls` and `grep` to `top` a
 
 > Tools that defy easy categorization but are too good to leave out.
 
+- [auglang](https://github.com/augmentation-ai/auglang) - Self-compiled typed systems language compiler emitting zero-libc Linux x86-64 and 16 KiB-aligned ARM64 static ELFs.
 - [GQL](https://github.com/amrdeveloper/gql) - A SQL-like query language for .git repositories.
 - [httm](https://github.com/kimono-koans/httm) - Interactive file-level Time Machine-like tool for ZFS/btrfs.
 - [prqlc](https://github.com/PRQL/prql) - PRQL compiler, a pipelined modern alternative to SQL.
